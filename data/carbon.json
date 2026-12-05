@@ -1,7 +1,7 @@
 {
   "version": "1.5.4",
-  "updated": "2026-12-04T18:54:13.430Z",
-  "forecastStart": "2026-12-04T18:30Z",
+  "updated": "2026-12-05T01:40:35.354Z",
+  "forecastStart": "2026-12-05T01:30Z",
   "source": "NESO Carbon Intensity API",
   "sourceUrl": "https://api.carbonintensity.org.uk/",
   "stale": true,
@@ -11,171 +11,45 @@
   "regions": null,
   "national": [
     {
-      "from": "2026-12-04T18:00Z",
-      "to": "2026-12-04T18:30Z",
-      "forecast": 237,
-      "actual": 233,
-      "index": "very high",
-      "regionid": null,
-      "shortname": null
-    },
-    {
-      "from": "2026-12-04T18:30Z",
-      "to": "2026-12-04T19:00Z",
-      "forecast": 235,
-      "actual": null,
-      "index": "very high",
-      "regionid": null,
-      "shortname": null
-    },
-    {
-      "from": "2026-12-04T19:00Z",
-      "to": "2026-12-04T19:30Z",
-      "forecast": 230,
-      "actual": null,
-      "index": "very high",
-      "regionid": null,
-      "shortname": null
-    },
-    {
-      "from": "2026-12-04T19:30Z",
-      "to": "2026-12-04T20:00Z",
-      "forecast": 224,
-      "actual": null,
-      "index": "high",
-      "regionid": null,
-      "shortname": null
-    },
-    {
-      "from": "2026-12-04T20:00Z",
-      "to": "2026-12-04T20:30Z",
-      "forecast": 219,
-      "actual": null,
-      "index": "high",
-      "regionid": null,
-      "shortname": null
-    },
-    {
-      "from": "2026-12-04T20:30Z",
-      "to": "2026-12-04T21:00Z",
-      "forecast": 210,
-      "actual": null,
-      "index": "high",
-      "regionid": null,
-      "shortname": null
-    },
-    {
-      "from": "2026-12-04T21:00Z",
-      "to": "2026-12-04T21:30Z",
-      "forecast": 201,
-      "actual": null,
-      "index": "high",
-      "regionid": null,
-      "shortname": null
-    },
-    {
-      "from": "2026-12-04T21:30Z",
-      "to": "2026-12-04T22:00Z",
-      "forecast": 193,
-      "actual": null,
-      "index": "high",
-      "regionid": null,
-      "shortname": null
-    },
-    {
-      "from": "2026-12-04T22:00Z",
-      "to": "2026-12-04T22:30Z",
-      "forecast": 184,
-      "actual": null,
-      "index": "high",
-      "regionid": null,
-      "shortname": null
-    },
-    {
-      "from": "2026-12-04T22:30Z",
-      "to": "2026-12-04T23:00Z",
-      "forecast": 176,
-      "actual": null,
-      "index": "high",
-      "regionid": null,
-      "shortname": null
-    },
-    {
-      "from": "2026-12-04T23:00Z",
-      "to": "2026-12-04T23:30Z",
-      "forecast": 159,
-      "actual": null,
-      "index": "moderate",
-      "regionid": null,
-      "shortname": null
-    },
-    {
-      "from": "2026-12-04T23:30Z",
-      "to": "2026-12-05T00:00Z",
-      "forecast": 146,
-      "actual": null,
-      "index": "moderate",
-      "regionid": null,
-      "shortname": null
-    },
-    {
-      "from": "2026-12-05T00:00Z",
-      "to": "2026-12-05T00:30Z",
-      "forecast": 137,
-      "actual": null,
-      "index": "moderate",
-      "regionid": null,
-      "shortname": null
-    },
-    {
-      "from": "2026-12-05T00:30Z",
-      "to": "2026-12-05T01:00Z",
-      "forecast": 130,
-      "actual": null,
-      "index": "moderate",
-      "regionid": null,
-      "shortname": null
-    },
-    {
       "from": "2026-12-05T01:00Z",
       "to": "2026-12-05T01:30Z",
-      "forecast": 123,
+      "forecast": 204,
       "actual": null,
-      "index": "moderate",
+      "index": "high",
       "regionid": null,
       "shortname": null
     },
     {
       "from": "2026-12-05T01:30Z",
       "to": "2026-12-05T02:00Z",
-      "forecast": 116,
+      "forecast": 194,
       "actual": null,
-      "index": "moderate",
+      "index": "high",
       "regionid": null,
       "shortname": null
     },
     {
       "from": "2026-12-05T02:00Z",
       "to": "2026-12-05T02:30Z",
-      "forecast": 110,
+      "forecast": 180,
       "actual": null,
-      "index": "moderate",
+      "index": "high",
       "regionid": null,
       "shortname": null
     },
     {
       "from": "2026-12-05T02:30Z",
       "to": "2026-12-05T03:00Z",
-      "forecast": 100,
+      "forecast": 175,
       "actual": null,
-      "index": "moderate",
+      "index": "high",
       "regionid": null,
       "shortname": null
     },
     {
       "from": "2026-12-05T03:00Z",
       "to": "2026-12-05T03:30Z",
-      "forecast": 95,
+      "forecast": 167,
       "actual": null,
       "index": "moderate",
       "regionid": null,
@@ -184,7 +58,7 @@
     {
       "from": "2026-12-05T03:30Z",
       "to": "2026-12-05T04:00Z",
-      "forecast": 94,
+      "forecast": 162,
       "actual": null,
       "index": "moderate",
       "regionid": null,
@@ -193,7 +67,7 @@
     {
       "from": "2026-12-05T04:00Z",
       "to": "2026-12-05T04:30Z",
-      "forecast": 91,
+      "forecast": 161,
       "actual": null,
       "index": "moderate",
       "regionid": null,
@@ -202,7 +76,7 @@
     {
       "from": "2026-12-05T04:30Z",
       "to": "2026-12-05T05:00Z",
-      "forecast": 91,
+      "forecast": 160,
       "actual": null,
       "index": "moderate",
       "regionid": null,
@@ -211,7 +85,7 @@
     {
       "from": "2026-12-05T05:00Z",
       "to": "2026-12-05T05:30Z",
-      "forecast": 91,
+      "forecast": 159,
       "actual": null,
       "index": "moderate",
       "regionid": null,
@@ -220,7 +94,7 @@
     {
       "from": "2026-12-05T05:30Z",
       "to": "2026-12-05T06:00Z",
-      "forecast": 91,
+      "forecast": 157,
       "actual": null,
       "index": "moderate",
       "regionid": null,
@@ -229,7 +103,7 @@
     {
       "from": "2026-12-05T06:00Z",
       "to": "2026-12-05T06:30Z",
-      "forecast": 94,
+      "forecast": 157,
       "actual": null,
       "index": "moderate",
       "regionid": null,
@@ -238,7 +112,7 @@
     {
       "from": "2026-12-05T06:30Z",
       "to": "2026-12-05T07:00Z",
-      "forecast": 100,
+      "forecast": 159,
       "actual": null,
       "index": "moderate",
       "regionid": null,
@@ -247,7 +121,7 @@
     {
       "from": "2026-12-05T07:00Z",
       "to": "2026-12-05T07:30Z",
-      "forecast": 106,
+      "forecast": 157,
       "actual": null,
       "index": "moderate",
       "regionid": null,
@@ -256,7 +130,7 @@
     {
       "from": "2026-12-05T07:30Z",
       "to": "2026-12-05T08:00Z",
-      "forecast": 121,
+      "forecast": 166,
       "actual": null,
       "index": "moderate",
       "regionid": null,
@@ -265,115 +139,115 @@
     {
       "from": "2026-12-05T08:00Z",
       "to": "2026-12-05T08:30Z",
-      "forecast": 133,
+      "forecast": 176,
       "actual": null,
-      "index": "moderate",
+      "index": "high",
       "regionid": null,
       "shortname": null
     },
     {
       "from": "2026-12-05T08:30Z",
       "to": "2026-12-05T09:00Z",
-      "forecast": 141,
+      "forecast": 184,
       "actual": null,
-      "index": "moderate",
+      "index": "high",
       "regionid": null,
       "shortname": null
     },
     {
       "from": "2026-12-05T09:00Z",
       "to": "2026-12-05T09:30Z",
-      "forecast": 146,
+      "forecast": 189,
       "actual": null,
-      "index": "moderate",
+      "index": "high",
       "regionid": null,
       "shortname": null
     },
     {
       "from": "2026-12-05T09:30Z",
       "to": "2026-12-05T10:00Z",
-      "forecast": 147,
+      "forecast": 192,
       "actual": null,
-      "index": "moderate",
+      "index": "high",
       "regionid": null,
       "shortname": null
     },
     {
       "from": "2026-12-05T10:00Z",
       "to": "2026-12-05T10:30Z",
-      "forecast": 147,
+      "forecast": 191,
       "actual": null,
-      "index": "moderate",
+      "index": "high",
       "regionid": null,
       "shortname": null
     },
     {
       "from": "2026-12-05T10:30Z",
       "to": "2026-12-05T11:00Z",
-      "forecast": 147,
+      "forecast": 191,
       "actual": null,
-      "index": "moderate",
+      "index": "high",
       "regionid": null,
       "shortname": null
     },
     {
       "from": "2026-12-05T11:00Z",
       "to": "2026-12-05T11:30Z",
-      "forecast": 149,
+      "forecast": 190,
       "actual": null,
-      "index": "moderate",
+      "index": "high",
       "regionid": null,
       "shortname": null
     },
     {
       "from": "2026-12-05T11:30Z",
       "to": "2026-12-05T12:00Z",
-      "forecast": 152,
+      "forecast": 189,
       "actual": null,
-      "index": "moderate",
+      "index": "high",
       "regionid": null,
       "shortname": null
     },
     {
       "from": "2026-12-05T12:00Z",
       "to": "2026-12-05T12:30Z",
-      "forecast": 154,
+      "forecast": 181,
       "actual": null,
-      "index": "moderate",
+      "index": "high",
       "regionid": null,
       "shortname": null
     },
     {
       "from": "2026-12-05T12:30Z",
       "to": "2026-12-05T13:00Z",
-      "forecast": 158,
+      "forecast": 183,
       "actual": null,
-      "index": "moderate",
+      "index": "high",
       "regionid": null,
       "shortname": null
     },
     {
       "from": "2026-12-05T13:00Z",
       "to": "2026-12-05T13:30Z",
-      "forecast": 163,
+      "forecast": 186,
       "actual": null,
-      "index": "moderate",
+      "index": "high",
       "regionid": null,
       "shortname": null
     },
     {
       "from": "2026-12-05T13:30Z",
       "to": "2026-12-05T14:00Z",
-      "forecast": 169,
+      "forecast": 191,
       "actual": null,
-      "index": "moderate",
+      "index": "high",
       "regionid": null,
       "shortname": null
     },
     {
       "from": "2026-12-05T14:00Z",
       "to": "2026-12-05T14:30Z",
-      "forecast": 179,
+      "forecast": 196,
       "actual": null,
       "index": "high",
       "regionid": null,
@@ -382,7 +256,7 @@
     {
       "from": "2026-12-05T14:30Z",
       "to": "2026-12-05T15:00Z",
-      "forecast": 185,
+      "forecast": 201,
       "actual": null,
       "index": "high",
       "regionid": null,
@@ -391,7 +265,7 @@
     {
       "from": "2026-12-05T15:00Z",
       "to": "2026-12-05T15:30Z",
-      "forecast": 192,
+      "forecast": 205,
       "actual": null,
       "index": "high",
       "regionid": null,
@@ -400,7 +274,7 @@
     {
       "from": "2026-12-05T15:30Z",
       "to": "2026-12-05T16:00Z",
-      "forecast": 197,
+      "forecast": 212,
       "actual": null,
       "index": "high",
       "regionid": null,
@@ -409,7 +283,7 @@
     {
       "from": "2026-12-05T16:00Z",
       "to": "2026-12-05T16:30Z",
-      "forecast": 202,
+      "forecast": 216,
       "actual": null,
       "index": "high",
       "regionid": null,
@@ -418,7 +292,7 @@
     {
       "from": "2026-12-05T16:30Z",
       "to": "2026-12-05T17:00Z",
-      "forecast": 205,
+      "forecast": 218,
       "actual": null,
       "index": "high",
       "regionid": null,
@@ -427,7 +301,7 @@
     {
       "from": "2026-12-05T17:00Z",
       "to": "2026-12-05T17:30Z",
-      "forecast": 209,
+      "forecast": 222,
       "actual": null,
       "index": "high",
       "regionid": null,
@@ -436,7 +310,7 @@
     {
       "from": "2026-12-05T17:30Z",
       "to": "2026-12-05T18:00Z",
-      "forecast": 211,
+      "forecast": 226,
       "actual": null,
       "index": "high",
       "regionid": null,
@@ -445,79 +319,79 @@
     {
       "from": "2026-12-05T18:00Z",
       "to": "2026-12-05T18:30Z",
-      "forecast": 213,
+      "forecast": 231,
       "actual": null,
-      "index": "high",
+      "index": "very high",
       "regionid": null,
       "shortname": null
     },
     {
       "from": "2026-12-05T18:30Z",
       "to": "2026-12-05T19:00Z",
-      "forecast": 215,
+      "forecast": 231,
       "actual": null,
-      "index": "high",
+      "index": "very high",
       "regionid": null,
       "shortname": null
     },
     {
       "from": "2026-12-05T19:00Z",
       "to": "2026-12-05T19:30Z",
-      "forecast": 214,
+      "forecast": 230,
       "actual": null,
-      "index": "high",
+      "index": "very high",
       "regionid": null,
       "shortname": null
     },
     {
       "from": "2026-12-05T19:30Z",
       "to": "2026-12-05T20:00Z",
-      "forecast": 216,
+      "forecast": 232,
       "actual": null,
-      "index": "high",
+      "index": "very high",
       "regionid": null,
       "shortname": null
     },
     {
       "from": "2026-12-05T20:00Z",
       "to": "2026-12-05T20:30Z",
-      "forecast": 216,
+      "forecast": 232,
       "actual": null,
-      "index": "high",
+      "index": "very high",
       "regionid": null,
       "shortname": null
     },
     {
       "from": "2026-12-05T20:30Z",
       "to": "2026-12-05T21:00Z",
-      "forecast": 213,
+      "forecast": 231,
       "actual": null,
-      "index": "high",
+      "index": "very high",
       "regionid": null,
       "shortname": null
     },
     {
       "from": "2026-12-05T21:00Z",
       "to": "2026-12-05T21:30Z",
-      "forecast": 212,
+      "forecast": 233,
       "actual": null,
-      "index": "high",
+      "index": "very high",
       "regionid": null,
       "shortname": null
     },
     {
       "from": "2026-12-05T21:30Z",
       "to": "2026-12-05T22:00Z",
-      "forecast": 208,
+      "forecast": 231,
       "actual": null,
-      "index": "high",
+      "index": "very high",
       "regionid": null,
       "shortname": null
     },
     {
       "from": "2026-12-05T22:00Z",
       "to": "2026-12-05T22:30Z",
-      "forecast": 206,
+      "forecast": 229,
       "actual": null,
       "index": "high",
       "regionid": null,
@@ -526,7 +400,7 @@
     {
       "from": "2026-12-05T22:30Z",
       "to": "2026-12-05T23:00Z",
-      "forecast": 204,
+      "forecast": 228,
       "actual": null,
       "index": "high",
       "regionid": null,
@@ -535,7 +409,7 @@
     {
       "from": "2026-12-05T23:00Z",
       "to": "2026-12-05T23:30Z",
-      "forecast": 200,
+      "forecast": 226,
       "actual": null,
       "index": "high",
       "regionid": null,
@@ -544,7 +418,7 @@
     {
       "from": "2026-12-05T23:30Z",
       "to": "2026-12-06T00:00Z",
-      "forecast": 200,
+      "forecast": 224,
       "actual": null,
       "index": "high",
       "regionid": null,
@@ -553,7 +427,7 @@
     {
       "from": "2026-12-06T00:00Z",
       "to": "2026-12-06T00:30Z",
-      "forecast": 197,
+      "forecast": 220,
       "actual": null,
       "index": "high",
       "regionid": null,
@@ -562,7 +436,7 @@
     {
       "from": "2026-12-06T00:30Z",
       "to": "2026-12-06T01:00Z",
-      "forecast": 194,
+      "forecast": 219,
       "actual": null,
       "index": "high",
       "regionid": null,
@@ -571,7 +445,7 @@
     {
       "from": "2026-12-06T01:00Z",
       "to": "2026-12-06T01:30Z",
-      "forecast": 194,
+      "forecast": 213,
       "actual": null,
       "index": "high",
       "regionid": null,
@@ -580,7 +454,7 @@
     {
       "from": "2026-12-06T01:30Z",
       "to": "2026-12-06T02:00Z",
-      "forecast": 188,
+      "forecast": 208,
       "actual": null,
       "index": "high",
       "regionid": null,
@@ -589,7 +463,7 @@
     {
       "from": "2026-12-06T02:00Z",
       "to": "2026-12-06T02:30Z",
-      "forecast": 185,
+      "forecast": 202,
       "actual": null,
       "index": "high",
       "regionid": null,
@@ -598,7 +472,7 @@
     {
       "from": "2026-12-06T02:30Z",
       "to": "2026-12-06T03:00Z",
-      "forecast": 179,
+      "forecast": 194,
       "actual": null,
       "index": "high",
       "regionid": null,
@@ -607,7 +481,7 @@
     {
       "from": "2026-12-06T03:00Z",
       "to": "2026-12-06T03:30Z",
-      "forecast": 171,
+      "forecast": 187,
       "actual": null,
       "index": "high",
       "regionid": null,
@@ -616,88 +490,88 @@
     {
       "from": "2026-12-06T03:30Z",
       "to": "2026-12-06T04:00Z",
-      "forecast": 162,
+      "forecast": 180,
       "actual": null,
-      "index": "moderate",
+      "index": "high",
       "regionid": null,
       "shortname": null
     },
     {
       "from": "2026-12-06T04:00Z",
       "to": "2026-12-06T04:30Z",
-      "forecast": 154,
+      "forecast": 176,
       "actual": null,
-      "index": "moderate",
+      "index": "high",
       "regionid": null,
       "shortname": null
     },
     {
       "from": "2026-12-06T04:30Z",
       "to": "2026-12-06T05:00Z",
-      "forecast": 153,
+      "forecast": 174,
       "actual": null,
-      "index": "moderate",
+      "index": "high",
       "regionid": null,
       "shortname": null
     },
     {
       "from": "2026-12-06T05:00Z",
       "to": "2026-12-06T05:30Z",
-      "forecast": 159,
+      "forecast": 173,
       "actual": null,
-      "index": "moderate",
+      "index": "high",
       "regionid": null,
       "shortname": null
     },
     {
       "from": "2026-12-06T05:30Z",
       "to": "2026-12-06T06:00Z",
-      "forecast": 154,
+      "forecast": 171,
       "actual": null,
-      "index": "moderate",
+      "index": "high",
       "regionid": null,
       "shortname": null
     },
     {
       "from": "2026-12-06T06:00Z",
       "to": "2026-12-06T06:30Z",
-      "forecast": 156,
+      "forecast": 174,
       "actual": null,
-      "index": "moderate",
+      "index": "high",
       "regionid": null,
       "shortname": null
     },
     {
       "from": "2026-12-06T06:30Z",
       "to": "2026-12-06T07:00Z",
-      "forecast": 158,
+      "forecast": 174,
       "actual": null,
-      "index": "moderate",
+      "index": "high",
       "regionid": null,
       "shortname": null
     },
     {
       "from": "2026-12-06T07:00Z",
       "to": "2026-12-06T07:30Z",
-      "forecast": 164,
+      "forecast": 178,
       "actual": null,
-      "index": "moderate",
+      "index": "high",
       "regionid": null,
       "shortname": null
     },
     {
       "from": "2026-12-06T07:30Z",
       "to": "2026-12-06T08:00Z",
-      "forecast": 169,
+      "forecast": 184,
       "actual": null,
-      "index": "moderate",
+      "index": "high",
       "regionid": null,
       "shortname": null
     },
     {
       "from": "2026-12-06T08:00Z",
       "to": "2026-12-06T08:30Z",
-      "forecast": 176,
+      "forecast": 191,
       "actual": null,
       "index": "high",
       "regionid": null,
@@ -706,7 +580,7 @@
     {
       "from": "2026-12-06T08:30Z",
       "to": "2026-12-06T09:00Z",
-      "forecast": 183,
+      "forecast": 200,
       "actual": null,
       "index": "high",
       "regionid": null,
@@ -715,7 +589,7 @@
     {
       "from": "2026-12-06T09:00Z",
       "to": "2026-12-06T09:30Z",
-      "forecast": 182,
+      "forecast": 205,
       "actual": null,
       "index": "high",
       "regionid": null,
@@ -724,7 +598,7 @@
     {
       "from": "2026-12-06T09:30Z",
       "to": "2026-12-06T10:00Z",
-      "forecast": 183,
+      "forecast": 208,
       "actual": null,
       "index": "high",
       "regionid": null,
@@ -733,7 +607,7 @@
     {
       "from": "2026-12-06T10:00Z",
       "to": "2026-12-06T10:30Z",
-      "forecast": 183,
+      "forecast": 209,
       "actual": null,
       "index": "high",
       "regionid": null,
@@ -742,7 +616,7 @@
     {
       "from": "2026-12-06T10:30Z",
       "to": "2026-12-06T11:00Z",
-      "forecast": 183,
+      "forecast": 207,
       "actual": null,
       "index": "high",
       "regionid": null,
@@ -751,7 +625,7 @@
     {
       "from": "2026-12-06T11:00Z",
       "to": "2026-12-06T11:30Z",
-      "forecast": 182,
+      "forecast": 207,
       "actual": null,
       "index": "high",
       "regionid": null,
@@ -760,7 +634,7 @@
     {
       "from": "2026-12-06T11:30Z",
       "to": "2026-12-06T12:00Z",
-      "forecast": 185,
+      "forecast": 208,
       "actual": null,
       "index": "high",
       "regionid": null,
@@ -769,7 +643,7 @@
     {
       "from": "2026-12-06T12:00Z",
       "to": "2026-12-06T12:30Z",
-      "forecast": 188,
+      "forecast": 209,
       "actual": null,
       "index": "high",
       "regionid": null,
@@ -778,7 +652,7 @@
     {
       "from": "2026-12-06T12:30Z",
       "to": "2026-12-06T13:00Z",
-      "forecast": 189,
+      "forecast": 208,
       "actual": null,
       "index": "high",
       "regionid": null,
@@ -787,7 +661,7 @@
     {
       "from": "2026-12-06T13:00Z",
       "to": "2026-12-06T13:30Z",
-      "forecast": 189,
+      "forecast": 207,
       "actual": null,
       "index": "high",
       "regionid": null,
@@ -796,7 +670,7 @@
     {
       "from": "2026-12-06T13:30Z",
       "to": "2026-12-06T14:00Z",
-      "forecast": 194,
+      "forecast": 203,
       "actual": null,
       "index": "high",
       "regionid": null,
@@ -805,7 +679,7 @@
     {
       "from": "2026-12-06T14:00Z",
       "to": "2026-12-06T14:30Z",
-      "forecast": 197,
+      "forecast": 202,
       "actual": null,
       "index": "high",
       "regionid": null,
@@ -814,7 +688,7 @@
     {
       "from": "2026-12-06T14:30Z",
       "to": "2026-12-06T15:00Z",
-      "forecast": 200,
+      "forecast": 201,
       "actual": null,
       "index": "high",
       "regionid": null,
@@ -823,7 +697,7 @@
     {
       "from": "2026-12-06T15:00Z",
       "to": "2026-12-06T15:30Z",
-      "forecast": 201,
+      "forecast": 200,
       "actual": null,
       "index": "high",
       "regionid": null,
@@ -841,7 +715,7 @@
     {
       "from": "2026-12-06T16:00Z",
       "to": "2026-12-06T16:30Z",
-      "forecast": 202,
+      "forecast": 203,
       "actual": null,
       "index": "high",
       "regionid": null,
@@ -850,7 +724,7 @@
     {
       "from": "2026-12-06T16:30Z",
       "to": "2026-12-06T17:00Z",
-      "forecast": 201,
+      "forecast": 205,
       "actual": null,
       "index": "high",
       "regionid": null,
@@ -859,7 +733,7 @@
     {
       "from": "2026-12-06T17:00Z",
       "to": "2026-12-06T17:30Z",
-      "forecast": 199,
+      "forecast": 202,
       "actual": null,
       "index": "high",
       "regionid": null,
@@ -868,7 +742,133 @@
     {
       "from": "2026-12-06T17:30Z",
       "to": "2026-12-06T18:00Z",
+      "forecast": 201,
+      "actual": null,
+      "index": "high",
+      "regionid": null,
+      "shortname": null
+    },
+    {
+      "from": "2026-12-06T18:00Z",
+      "to": "2026-12-06T18:30Z",
+      "forecast": 200,
+      "actual": null,
+      "index": "high",
+      "regionid": null,
+      "shortname": null
+    },
+    {
+      "from": "2026-12-06T18:30Z",
+      "to": "2026-12-06T19:00Z",
+      "forecast": 199,
+      "actual": null,
+      "index": "high",
+      "regionid": null,
+      "shortname": null
+    },
+    {
+      "from": "2026-12-06T19:00Z",
+      "to": "2026-12-06T19:30Z",
       "forecast": 198,
+      "actual": null,
+      "index": "high",
+      "regionid": null,
+      "shortname": null
+    },
+    {
+      "from": "2026-12-06T19:30Z",
+      "to": "2026-12-06T20:00Z",
+      "forecast": 197,
+      "actual": null,
+      "index": "high",
+      "regionid": null,
+      "shortname": null
+    },
+    {
+      "from": "2026-12-06T20:00Z",
+      "to": "2026-12-06T20:30Z",
+      "forecast": 192,
+      "actual": null,
+      "index": "high",
+      "regionid": null,
+      "shortname": null
+    },
+    {
+      "from": "2026-12-06T20:30Z",
+      "to": "2026-12-06T21:00Z",
+      "forecast": 193,
+      "actual": null,
+      "index": "high",
+      "regionid": null,
+      "shortname": null
+    },
+    {
+      "from": "2026-12-06T21:00Z",
+      "to": "2026-12-06T21:30Z",
+      "forecast": 191,
+      "actual": null,
+      "index": "high",
+      "regionid": null,
+      "shortname": null
+    },
+    {
+      "from": "2026-12-06T21:30Z",
+      "to": "2026-12-06T22:00Z",
+      "forecast": 190,
+      "actual": null,
+      "index": "high",
+      "regionid": null,
+      "shortname": null
+    },
+    {
+      "from": "2026-12-06T22:00Z",
+      "to": "2026-12-06T22:30Z",
+      "forecast": 189,
+      "actual": null,
+      "index": "high",
+      "regionid": null,
+      "shortname": null
+    },
+    {
+      "from": "2026-12-06T22:30Z",
+      "to": "2026-12-06T23:00Z",
+      "forecast": 188,
+      "actual": null,
+      "index": "high",
+      "regionid": null,
+      "shortname": null
+    },
+    {
+      "from": "2026-12-06T23:00Z",
+      "to": "2026-12-06T23:30Z",
+      "forecast": 181,
+      "actual": null,
+      "index": "high",
+      "regionid": null,
+      "shortname": null
+    },
+    {
+      "from": "2026-12-06T23:30Z",
+      "to": "2026-12-07T00:00Z",
+      "forecast": 176,
+      "actual": null,
+      "index": "high",
+      "regionid": null,
+      "shortname": null
+    },
+    {
+      "from": "2026-12-07T00:00Z",
+      "to": "2026-12-07T00:30Z",
+      "forecast": 178,
+      "actual": null,
+      "index": "high",
+      "regionid": null,
+      "shortname": null
+    },
+    {
+      "from": "2026-12-07T00:30Z",
+      "to": "2026-12-07T01:00Z",
+      "forecast": 180,
       "actual": null,
       "index": "high",
       "regionid": null,
