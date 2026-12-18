@@ -1,7 +1,7 @@
 {
   "version": "1.5.4",
-  "updated": "2026-12-18T14:52:04.673Z",
-  "forecastStart": "2026-12-18T14:30Z",
+  "updated": "2026-12-18T19:38:29.527Z",
+  "forecastStart": "2026-12-18T19:30Z",
   "source": "NESO Carbon Intensity API",
   "sourceUrl": "https://api.carbonintensity.org.uk/",
   "stale": true,
@@ -10,96 +10,6 @@
   ],
   "regions": null,
   "national": [
-    {
-      "from": "2026-12-18T14:00Z",
-      "to": "2026-12-18T14:30Z",
-      "forecast": 96,
-      "actual": 115,
-      "index": "moderate",
-      "regionid": null,
-      "shortname": null
-    },
-    {
-      "from": "2026-12-18T14:30Z",
-      "to": "2026-12-18T15:00Z",
-      "forecast": 96,
-      "actual": null,
-      "index": "moderate",
-      "regionid": null,
-      "shortname": null
-    },
-    {
-      "from": "2026-12-18T15:00Z",
-      "to": "2026-12-18T15:30Z",
-      "forecast": 93,
-      "actual": null,
-      "index": "moderate",
-      "regionid": null,
-      "shortname": null
-    },
-    {
-      "from": "2026-12-18T15:30Z",
-      "to": "2026-12-18T16:00Z",
-      "forecast": 92,
-      "actual": null,
-      "index": "moderate",
-      "regionid": null,
-      "shortname": null
-    },
-    {
-      "from": "2026-12-18T16:00Z",
-      "to": "2026-12-18T16:30Z",
-      "forecast": 94,
-      "actual": null,
-      "index": "moderate",
-      "regionid": null,
-      "shortname": null
-    },
-    {
-      "from": "2026-12-18T16:30Z",
-      "to": "2026-12-18T17:00Z",
-      "forecast": 98,
-      "actual": null,
-      "index": "moderate",
-      "regionid": null,
-      "shortname": null
-    },
-    {
-      "from": "2026-12-18T17:00Z",
-      "to": "2026-12-18T17:30Z",
-      "forecast": 99,
-      "actual": null,
-      "index": "moderate",
-      "regionid": null,
-      "shortname": null
-    },
-    {
-      "from": "2026-12-18T17:30Z",
-      "to": "2026-12-18T18:00Z",
-      "forecast": 100,
-      "actual": null,
-      "index": "moderate",
-      "regionid": null,
-      "shortname": null
-    },
-    {
-      "from": "2026-12-18T18:00Z",
-      "to": "2026-12-18T18:30Z",
-      "forecast": 105,
-      "actual": null,
-      "index": "moderate",
-      "regionid": null,
-      "shortname": null
-    },
-    {
-      "from": "2026-12-18T18:30Z",
-      "to": "2026-12-18T19:00Z",
-      "forecast": 106,
-      "actual": null,
-      "index": "moderate",
-      "regionid": null,
-      "shortname": null
-    },
     {
       "from": "2026-12-18T19:00Z",
       "to": "2026-12-18T19:30Z",
