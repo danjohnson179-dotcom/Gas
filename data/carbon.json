@@ -1,12 +1,13 @@
 {
   "version": "1.5.4",
-  "updated": "2026-12-19T14:30:44.419Z",
-  "forecastStart": "2026-12-19T14:30Z",
+  "updated": "2026-12-19T18:42:32.176Z",
+  "forecastStart": "2026-12-19T18:30Z",
   "source": "NESO Carbon Intensity API",
   "sourceUrl": "https://api.carbonintensity.org.uk/",
   "stale": true,
   "warnings": [
-    "Regional: NESO regional endpoint returned no forecast periods."
+    "Regional: NESO regional endpoint returned no forecast periods.",
+    "National: NESO national endpoint returned no forecast periods."
   ],
   "regions": null,
   "national": [
