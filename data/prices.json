@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-20T16:14:10.712Z",
+  "updated": "2026-12-20T20:11:27.165Z",
   "currency": "GBP",
   "displayUnit": "GBP/MWh",
   "version": "1.1.0",
   "electricity": {
     "status": "ok",
-    "gbpPerMWh": 166.39,
-    "volumeMWh": 2266.5,
+    "gbpPerMWh": 169.83,
+    "volumeMWh": 2878.05,
     "provider": "APXMIDP",
-    "observationTime": "2026-12-20T16:00:00Z",
+    "observationTime": "2026-12-20T19:30:00Z",
     "source": "Elexon Insights Market Index Data",
     "sourceLabel": "Elexon short-term GB market",
     "sourceUrl": "https://bmrs.elexon.co.uk/market-index-prices"
@@ -17,7 +17,7 @@
     "status": "ok",
     "gbpPerMWh": 60.57,
     "pencePerTherm": 177.5,
-    "observationTime": "2026-12-20T16:14:10.711Z",
+    "observationTime": "2026-12-20T20:11:27.165Z",
     "source": "Trading Economics UK Natural Gas benchmark",
     "sourceLabel": "UK NBP gas benchmark",
     "sourceUrl": "https://tradingeconomics.com/commodity/uk-natural-gas",
