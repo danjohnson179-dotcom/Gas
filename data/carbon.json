@@ -1,7 +1,7 @@
 {
   "version": "1.5.4",
-  "updated": "2026-12-21T22:29:01.751Z",
-  "forecastStart": "2026-12-21T22:00Z",
+  "updated": "2026-12-22T03:28:04.525Z",
+  "forecastStart": "2026-12-22T03:00Z",
   "source": "NESO Carbon Intensity API",
   "sourceUrl": "https://api.carbonintensity.org.uk/",
   "stale": true,
